@@ -32,7 +32,7 @@ const saudacao = function() { // Variável do tipo função
 console.log(nome); // Saída: João
 console.log(idade); // Saída: 25
 console.log(pi); // Saída: 3.14
-console.log(preco); // Saída: true
+console.log(preco); // Saída: 19.99
 console.log(frutas); // Saída: ["maçã", "banana", "laranja"]
 console.log(pessoa); // Saída: { nome: "Maria", idade: 30 }
 console.log(saudacao()); // Saída: Olá! 
@@ -48,3 +48,13 @@ Array: Representa uma coleção de elementos, que podem ser de diferentes tipos.
 
 Object: Representa uma coleção de pares chave-valor, permitindo armazenar dados estruturados. Exemplo: { nome: "João", idade: 25 }
 */
+
+
+let numeroDeAlunos = 50;
+
+if (numeroDeAlunos > 30) {
+    console.log("A turma está cheia.");
+}
+else {
+    console.log("Ainda há vagas na turma.");
+}  
