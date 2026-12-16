@@ -22,6 +22,7 @@ Tipos de Dados
 
 */
 
+/*
 const numero = 42; // Variável do tipo number, posso guardar números inteiros ou decimais
 const pi = 3.14; // Variável do tipo number, posso guardar números decimais não usamos virgula, usamos ponto para separar a parte inteira da decimal
 
@@ -33,4 +34,22 @@ if (emailUsuario.includes("@")) { // Verifica se o email contém o caractere "@"
     console.log("O email é válido.");
 } else {
     console.log("O email é inválido.");
-}   
+}
+*/
+
+const name = "Cassiano"; // Variável do tipo string, posso guardar textos
+const age = 34; // Variável do tipo number, posso guardar números inteiros ou decimais
+const address = "Rua das Flores, 123"; // Variável do tipo string, posso guardar textos
+const email = "cassiano1201@gmail.com"; // Variável do tipo string, posso guardar textos
+const phone = "123456789"; // Variável do tipo string, posso guardar textos 
+
+// Objeto do tipo object, posso guardar múltiplos valores de diferentes tipos
+const cassiano = {
+    name: "Cassiano",
+    age: 34,
+    address: "Rua das Flores, 123",
+    email: "cassiano1201@gmail.com",
+    phone: "123456789"
+};
+
+console.log(cassiano);
