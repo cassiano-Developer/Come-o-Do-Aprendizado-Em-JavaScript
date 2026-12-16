@@ -50,6 +50,16 @@ Object: Representa uma coleção de pares chave-valor, permitindo armazenar dado
 */
 
 
+const idadeDoUsuario1 = 30; // Variável do tipo number e declarei usando nome e numero do usuário 1
+const idadeDoUsuario2 = 25;
+if (idadeDoUsuario1 > idadeDoUsuario2) {
+    console.log("O usuário 1 é mais velho que o usuário 2.");
+} else if (idadeDoUsuario1 < idadeDoUsuario2) {
+    console.log("O usuário 2 é mais velho que o usuário 1.");
+} else {
+    console.log("Os usuários têm a mesma idade.");
+}
+
 let numeroDeAlunos = 50;
 
 if (numeroDeAlunos > 30) {
