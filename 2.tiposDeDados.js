@@ -47,9 +47,16 @@ const phone = "123456789"; // Variável do tipo string, posso guardar textos
 const cassiano = {
     name: "Cassiano",
     age: 34,
-    address: "Rua das Flores, 123",
+    address: { 
+        street: "Rua das Flores",
+        number: 123,
+        complement: "Apto 101",
+        city: "São Paulo",
+        state: "SP",
+        zipCode: "01234-567"
+    },
     email: "cassiano1201@gmail.com",
     phone: "123456789"
 };
 
-console.log(cassiano);
+console.log(cassiano.address.city); // Saída: São Paulo
