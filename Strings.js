@@ -1,0 +1,15 @@
+/*
+O que são strings em JavaScript?
+
+Strings são sequências de caracteres usadas 
+para representar texto em JavaScript. 
+Elas podem conter letras, números, símbolos e espaços. 
+As strings são delimitadas por 
+aspas simples (' '), aspas duplas (" ") ou crases (` `) para template literals. 
+*/
+
+const saudacao = "Olá, mundo!"; // String delimitada por aspas duplas
+const nome = 'João'; // String delimitada por aspas simples
+const mensagem = `Bem-vindo, ${nome}!`; // String delimitada por crases (template literal)  
+
+console.log(saudacao, nome, mensagem); // Saída: Olá, mundo! João Bem-vindo, João!
