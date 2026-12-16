@@ -19,6 +19,7 @@ Tipos de Dados
 4. arrays
 5. objects
 6. functions
+7. undefined e null
 
 */
 
